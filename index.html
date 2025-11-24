@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Форма отправки</h1>
+
+<form action="submit.php" method="post">
+    <label>Имя:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <button type="submit">Отправить</button>
+</form>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Добро пожаловать!</h1>
+
+<nav>
+    <a href="index.html">Главная</a> |
+    <a href="quiz.html">Тест</a> |
+    <a href="contact.html">Контакты</a>
+</nav>
+
+<p>На нашем сайте вы можете пройти тест и оставить контактные данные.</p>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Квиз по химии</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Квиз по химии (10 вопросов)</h1>
+    <form id="quizForm">
+
+        <div class="question">
+            <p>1. Символ водорода?</p>
+            <label><input type="radio" name="q1" value="H"> H</label>
+            <label><input type="radio" name="q1" value="O"> O</label>
+            <label><input type="radio" name="q1" value="He"> He</label>
+        </div>
+
+        <div class="question">
+            <p>2. Молярная масса воды (H₂O)?</p>
+            <label><input type="radio" name="q2" value="18"> 18 г/моль</label>
+            <label><input type="radio" name="q2" value="20"> 20 г/моль</label>
+            <label><input type="radio" name="q2" value="16"> 16 г/моль</label>
+        </div>
+
+        <div class="question">
+            <p>3. Какой газ выделяется при реакции уксуса и соды?</p>
+            <label><input type="radio" name="q3" value="CO2"> CO₂</label>
+            <label><input type="radio" name="q3" value="O2"> O₂</label>
+            <label><input type="radio" name="q3" value="H2"> H₂</label>
+        </div>
+
+        <div class="question">
+            <p>4. Формула серной кислоты?</p>
+            <label><input type="radio" name="q4" value="H2SO4"> H₂SO₄</label>
+            <label><input type="radio" name="q4" value="HCl"> HCl</label>
+            <label><input type="radio" name="q4" value="HNO3"> HNO₃</label>
+        </div>
+
+        <div class="question">
+            <p>5. Щёлочь — это?</p>
+            <label><input type="radio" name="q5" value="NaOH"> NaOH</label>
+            <label><input type="radio" name="q5" value="HCl"> HCl</label>
+            <label><input type="radio" name="q5" value="CO2"> CO₂</label>
+        </div>
+
+        <div class="question">
+            <p>6. Какой элемент обозначается Fe?</p>
+            <label><input type="radio" name="q6" value="Фтор"> Фтор</label>
+            <label><input type="radio" name="q6" value="Железо"> Железо</label>
+            <label><input type="radio" name="q6" value="Фосфор"> Фосфор</label>
+        </div>
+
+        <div class="question">
+            <p>7. При нагревании карбоната кальция выделяется?</p>
+            <label><input type="radio" name="q7" value="CO2"> CO₂</label>
+            <label><input type="radio" name="q7" value="O2"> O₂</label>
+            <label><input type="radio" name="q7" value="H2"> H₂</label>
+        </div>
+
+        <div class="question">
+            <p>8. Химическая связь в молекуле NaCl?</p>
+            <label><input type="radio" name="q8" value="Ионная"> Ионная</label>
+            <label><input type="radio" name="q8" value="Ковалентная"> Ковалентная</label>
+            <label><input type="radio" name="q8" value="Металлическая"> Металлическая</label>
+        </div>
+
+        <div class="question">
+            <p>9. Основной газ в атмосфере Земли?</p>
+            <label><input type="radio" name="q9" value="Азот"> Азот</label>
+            <label><input type="radio" name="q9" value="Кислород"> Кислород</label>
+            <label><input type="radio" name="q9" value="CO2"> CO₂</label>
+        </div>
+
+        <div class="question">
+            <p>10. pH нейтрального раствора?</p>
+            <label><input type="radio" name="q10" value="7"> 7</label>
+            <label><input type="radio" name="q10" value="0"> 0</label>
+            <label><input type="radio" name="q10" value="14"> 14</label>
+        </div>
+
+        <button type="button" onclick="checkQuiz()">Проверить ответы</button>
+    </form>
+
+    <p id="result"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Химический сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Добро пожаловать в мир химии!</h1>
+
+    <nav>
+        <a href="index.html">Главная</a> |
+        <a href="quiz.html">Квиз</a>
+    </nav>
+
+    <section class="elements">
+        <h2>Некоторые химические элементы</h2>
+        <div class="element">
+            <img src="images/h2o.png" alt="Вода">
+            <p>H₂O — вода. Универсальный растворитель.</p>
+        </div>
+        <div class="element">
+            <img src="images/naoh.png" alt="Гидроксид натрия">
+            <p>NaOH — щёлочь, сильный едкий гидроксид натрия.</p>
+        </div>
+        <div class="element">
+            <img src="images/periodic.png" alt="Периодическая таблица">
+            <p>Периодическая таблица Менделеева — систематизация всех элементов.</p>
+        </div>
+        <div class="element">
+            <img src="images/flask.png" alt="Колба">
+            <p>Колба — основной лабораторный прибор для реакций.</p>
+        </div>
+    </section>
+</div>
+</body>
+</html>
+<div class="element">
+    <img src="images/h2o.png" alt="Вода" class="element-img">
+    <p>H₂O — вода. Универсальный растворитель.</p>
+</div>
